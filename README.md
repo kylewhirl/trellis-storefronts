@@ -42,7 +42,7 @@ Open Font Licenses. Connected stores supply their own branding and catalog data.
 
 ## Verify the websites
 
-Run `npm test` for dependency-free HTTP and offline API contract tests. The mock transport in
+Run `npm test` for dependency-free HTTP and offline API contract tests. Both server entry points also run in connected mode against a [mock flower shop API](test/http.test.mjs). This checks that the fictional brand disappears, the published price wins, the catalog is reused and the quote reaches the order endpoint. The mock transport in
 [test/storefront.test.mjs](test/storefront.test.mjs) shows the exact request bodies.
 
 To run the full suite including desktop and phone purchases in WebKit:
