@@ -1,0 +1,19 @@
+{
+  "name": "trellis-storefront-starters",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "cafe": "node cafe/server.mjs",
+    "market": "node market/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build": "node build.mjs",
+    "test:browser": "npm run build && node --test test/browser.mjs",
+    "verify": "npm test && npm run test:browser"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1"
+  }
+}

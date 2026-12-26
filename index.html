@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trellis storefronts</title>
+<style>
+@font-face{font-family:DM;src:url(./butterday/dm-sans.woff2)}
+@font-face{font-family:Butter;src:url(./butterday/fraunces.woff2)}
+@font-face{font-family:Loma;src:url(./loma/instrument-italic.woff2)}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1500px;background:#fcfaf4;color:#232a23;font:16px DM,system-ui;padding:0 5vw 40px}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:30px 0;gap:25px;flex-wrap:wrap}
+header{border-bottom:1px solid #232a2330}strong{font-size:26px;letter-spacing:-.06em}
+h1{font:normal clamp(48px,7vw,110px)/1 DM;letter-spacing:-.07em;margin:7vh 0 5vh}
+a{color:inherit;text-underline-offset:5px}main{display:grid;grid-template-columns:1fr 1fr;gap:2vw}
+main a{text-decoration:none;background:#ffdf69;color:#153aa7;overflow:hidden}
+main a+a{background:#32251a;color:#fcfaf4}
+img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover;object-position:72% center}
+section{padding:24px 6% 32px}h2{font:800 clamp(46px,5.5vw,94px)/1 Butter,Georgia;margin:0 0 16px;letter-spacing:-.05em}
+a+a h2{font:normal clamp(46px,5.5vw,94px)/1 Loma,Georgia}span{float:right}
+main a:hover span{transform:translateX(4px)}
+@media(max-width:720px){main{grid-template-columns:1fr;gap:22px}h1{margin:34px 0}header,footer{gap:14px;font-size:14px}}
+</style>
+<header><strong>Trellis</strong><a href="https://github.com/kylewhirl/trellis-storefronts">Get the code ↗</a></header>
+<h1>Explore the storefronts</h1>
+<main>
+<a href="./butterday/"><img src="./butterday/images/cover.webp" alt=""><section><h2>Butterday</h2>Bakery &amp; coffee <span>Order pickup →</span></section></a>
+<a href="./loma/"><img src="./loma/images/cover.webp" alt=""><section><h2>Loma</h2>Ceramics studio <span>Shop ceramics →</span></section></a>
+</main>
+<footer>Fictional shops with simulated checkout<a href="https://github.com/kylewhirl/trellis-storefronts/blob/main/AGENTS.md">Build with an AI agent ↗</a></footer>
+</html>
